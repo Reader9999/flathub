@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=CamChat
+Comment=Kamera ve yazılı sohbet uygulaması
+Exec=camchat
+Icon=city.batman.CamChat
+Terminal=false
+Categories=Network;Chat;VideoConference;
+StartupNotify=true
